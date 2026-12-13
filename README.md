@@ -100,7 +100,7 @@ Implementation steps:
 #### ETL Development
 - [Bronze Notebook]([url](https://github.com/paulinjesintha/healthcare-revenue-cycle-analytics/blob/44129c3bb2018907809f107df0eb1a071015cfb1/02_Silver_Transformation_cali_ETL.ipynb))
 - [Silver Notebook]([url](https://github.com/paulinjesintha/healthcare-revenue-cycle-analytics/blob/44129c3bb2018907809f107df0eb1a071015cfb1/02_Silver_Transformation_cali_ETL.ipynb))
-- Gold Notebook
+- [Gold Notebook]([url](https://github.com/paulinjesintha/healthcare-revenue-cycle-analytics/blob/8065e17c5ad1de69f8da91d4ff6bc24db390d9cf/03_Gold_Model_cali_ETL.ipynb))
 
 ### 3. Medallion Architecture
 
