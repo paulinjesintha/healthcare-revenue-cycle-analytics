@@ -98,8 +98,8 @@ Implementation steps:
 
 
 #### ETL Development
-- [Bronze Notebook] Bronze_Ingestion_cali_ETL.ipynb
-- [Silver Notebook](03-notebooks/silver/)
+- Bronze Notebook https://github.com/paulinjesintha/healthcare-revenue-cycle-analytics/blob/44129c3bb2018907809f107df0eb1a071015cfb1/02_Silver_Transformation_cali_ETL.ipynb
+- [Silver Notebook]([url](https://github.com/paulinjesintha/healthcare-revenue-cycle-analytics/blob/44129c3bb2018907809f107df0eb1a071015cfb1/02_Silver_Transformation_cali_ETL.ipynb))
 - [Gold Notebook](03-notebooks/gold/)
 
 ### 3. Medallion Architecture
