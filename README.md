@@ -15,10 +15,20 @@ business intelligence project.
 
 
 ### 1. Google BigQuery
-[View BigQuery Connection](01-source-data/bigquery_connection.md)
+
+
+<img width="1448" height="555" alt="Screenshot 2026-12-13 at 4 44 04 PM" src="https://github.com/user-attachments/assets/cd7765d9-8367-4499-b081-d65a83c55877" />
+
 
 ### 2. Databricks Integration
-[View Connection Documentation](02-databricks-connection/bigquery_to_databricks.md)
+
+<img width="807" height="390" alt="Screenshot 2026-12-13 at 4 51 05 PM" src="https://github.com/user-attachments/assets/029036a9-90b2-48c8-acf5-63dd481f8e57" />
+
+<img width="1047" height="457" alt="image" src="https://github.com/user-attachments/assets/64412b27-2d4e-4424-a805-0902b0b6c5a7" />
+
+
+<img width="927" height="648" alt="image" src="https://github.com/user-attachments/assets/4a295d02-3db7-4f23-ba4d-a712af822678" />
+
 
 ### 3. ETL Development
 - [Bronze Notebook](03-notebooks/bronze/)
@@ -26,12 +36,14 @@ business intelligence project.
 - [Gold Notebook](03-notebooks/gold/)
 
 ### 4. ETL Automation
-[View Databricks Workflow](04-etl-automation/)
 
 <img width="1252" height="667" alt="Screenshot 2026-12-13 at 4 41 23 PM" src="https://github.com/user-attachments/assets/beab6503-14b9-4d2f-b502-0b863d86df9d" />
 
 ### 5. Power BI Reporting
-[View Dashboard Documentation](05-powerbi-report/)
+<img width="1469" height="516" alt="Screenshot 2026-12-13 at 4 55 37 PM" src="https://github.com/user-attachments/assets/a7ba67b0-55ba-41c2-8512-5886bfd5af0a" />
+
+
+Link : https://app.powerbi.com/view?r=eyJrIjoiNGU0ZDdiNjQtNmZkMC00MGRkLTgwY2YtYTBjNTljYjY1N2I4IiwidCI6ImQ1N2QzMmNjLWMxMjEtNDg4Zi1iMDdiLWRmZTcwNTY4MGM3MSIsImMiOjN9
 
 ## Technologies
 - Google Cloud Platform
