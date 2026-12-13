@@ -1,12 +1,6 @@
 # Healthcare-revenue-cycle-analytics
-End-to-end Healthcare Revenue Cycle Analytics project using Google BigQuery, Azure Databricks, Medallion Architecture, automated ETL workflows, and BI reporting.
+End-to-end healthcare data engineering and business intelligence project in Healthcare Revenue Cycle Analytics using Google BigQuery, Azure Databricks, Medallion Architecture, automated ETL workflows, and BI reporting.
 
-
-
-# Healthcare Revenue Cycle Analytics
-
-End-to-end healthcare data engineering and
-business intelligence project.
 
 ### Project Overview
 
