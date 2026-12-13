@@ -98,7 +98,7 @@ Implementation steps:
 
 
 #### ETL Development
-- [Bronze Notebook](03-notebooks/bronze/)
+- [Bronze Notebook] Bronze_Ingestion_cali_ETL.ipynb
 - [Silver Notebook](03-notebooks/silver/)
 - [Gold Notebook](03-notebooks/gold/)
 
