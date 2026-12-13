@@ -12,7 +12,7 @@ business intelligence project.
 
 Healthcare organizations generate large volumes of data related to patients, encounters, claims, billing, payments, and denials.
 
-The objective of this project is to build a structured data pipeline that ingests healthcare datasets from Google BigQuery, processes them through Databricks, leverages Genie AI to fine tune the code, and delivers analytics-ready datasets for business intelligence reporting in Power BI.
+The objective of this project is to build a structured data pipeline that ingests healthcare datasets from Google BigQuery, processes them through Databricks, leverages ** Genie AI** to fine tune the code, and delivers analytics-ready datasets for business intelligence reporting in Power BI.
 
 ### Key objectives:
 
